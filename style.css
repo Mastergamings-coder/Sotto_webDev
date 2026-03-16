@@ -1,0 +1,145 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.todo-container {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    width: 100%;
+    max-width: 400px;
+}
+
+h2 { text-align: center; color: #333; }
+
+#date-time-container {
+    text-align: center;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+#current-date {
+    font-size: 0.9rem;
+    color: #666;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#current-time {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #764ba2;
+    margin: 5px 0 0 0;
+}
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 1.5rem;
+}
+
+.status-container {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.completed-timestamp {
+    font-size: 0.75rem;
+    font-weight: bold;
+    transition: opacity 0.3s ease;
+}
+
+/* Optional: Make the text click-to-complete more obvious */
+.task-text {
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.task-text:hover {
+    color: #764ba2;
+}
+input {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+}
+
+input:focus { border-color: #764ba2; }
+
+button {
+    padding: 10px 20px;
+    background-color: #764ba2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover { background-color: #5a377d; }
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #f9f9f9;
+    margin-bottom: 8px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 6px;
+    border-left: 4px solid #764ba2;
+    animation: fadeIn 0.3s ease;
+}
+
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.delete-btn {
+    background: #ff5e5e;
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Add this to the bottom of your style.css */
+.status-row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-top: 4px;
+}
+
+.deadline-tag {
+    font-size: 0.75rem;
+    color: #e67e22; /* Orange for the scheduled time */
+    background: #fff3e0;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.done-tag {
+    font-size: 0.75rem;
+    color: #27ae60; /* Green for the concluded time */
+    font-weight: bold;
+}
